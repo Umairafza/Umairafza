@@ -384,21 +384,6 @@ Led a team of nearly 70 members, overseeing strategic planning, team management,
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Umairafza&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Umairafza&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Umairafza&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 GitHub Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Umairafza&theme=tokyo-night&hide_border=true)
-
----
 
 ## 🤝 Connect With Me
 
@@ -408,7 +393,6 @@ Led a team of nearly 70 members, overseeing strategic planning, team management,
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=Umairafza&label=Profile%20Views&color=0e75b6&style=flat)
 
 ### 💡 Building Secure, Scalable & Reliable Digital Solutions
 
